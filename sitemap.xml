@@ -1,19 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://tirsiratakip.com/</loc>
-    <lastmod>2026-11-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://tirsiratakip.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tirsiratakip.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tirsiratakip.com/"/>
-  </url>
-  <url>
-    <loc>https://tirsiratakip.com/en/</loc>
-    <lastmod>2026-11-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://tirsiratakip.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tirsiratakip.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tirsiratakip.com/"/>
-  </url>
-  <url><loc>https://tirsiratakip.com/privacy.html</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://tirsiratakip.com/terms.html</loc><lastmod>2026-11-03</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://tirsiratakip.com/</loc></url>
+  <url><loc>https://tirsiratakip.com/en/</loc></url>
+  <url><loc>https://tirsiratakip.com/ar/</loc></url>
+  <url><loc>https://tirsiratakip.com/ru/</loc></url>
+  <url><loc>https://tirsiratakip.com/uk/</loc></url>
+  <url><loc>https://tirsiratakip.com/de/</loc></url>
+  <url><loc>https://tirsiratakip.com/fr/</loc></url>
+  <url><loc>https://tirsiratakip.com/es/</loc></url>
+  <url><loc>https://tirsiratakip.com/it/</loc></url>
+  <url><loc>https://tirsiratakip.com/nl/</loc></url>
+  <url><loc>https://tirsiratakip.com/pt/</loc></url>
+  <url><loc>https://tirsiratakip.com/be/</loc></url>
+  <url><loc>https://tirsiratakip.com/pl/</loc></url>
+  <url><loc>https://tirsiratakip.com/cs/</loc></url>
+  <url><loc>https://tirsiratakip.com/sk/</loc></url>
+  <url><loc>https://tirsiratakip.com/hu/</loc></url>
+  <url><loc>https://tirsiratakip.com/ro/</loc></url>
+  <url><loc>https://tirsiratakip.com/bg/</loc></url>
+  <url><loc>https://tirsiratakip.com/sr/</loc></url>
+  <url><loc>https://tirsiratakip.com/lt/</loc></url>
+  <url><loc>https://tirsiratakip.com/lv/</loc></url>
+  <url><loc>https://tirsiratakip.com/az/</loc></url>
+  <url><loc>https://tirsiratakip.com/ka/</loc></url>
+  <url><loc>https://tirsiratakip.com/kk/</loc></url>
+  <url><loc>https://tirsiratakip.com/uz/</loc></url>
+  <url><loc>https://tirsiratakip.com/ky/</loc></url>
+  <url><loc>https://tirsiratakip.com/fa/</loc></url>
+  <url><loc>https://tirsiratakip.com/sw/</loc></url>
+  <url><loc>https://tirsiratakip.com/zh/</loc></url>
+  <url><loc>https://tirsiratakip.com/privacy.html</loc></url>
+  <url><loc>https://tirsiratakip.com/terms.html</loc></url>
 </urlset>

@@ -5,19 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="darkreader-lock">
-<script>
-(function(){var h=location.pathname.indexOf('/en')===0?'en':'tr',s;
-try{s=localStorage.getItem('lang')}catch(e){}
-var w=s==='tr'||s==='en'?s:/^tr/i.test(navigator.language)?'tr':'en';
-if(w!==h&&!/bot|crawl|spider/i.test(navigator.userAgent))location.replace(w==='en'?'/en/':'/');
-document.addEventListener('click',function(e){var a=e.target.closest('.lang a');if(a)try{localStorage.setItem('lang',a.getAttribute('hreflang')||h)}catch(x){}});
-})();
-</script>
+<script src="/locale.js" defer></script>
 <title>Tır Sıra Takip: tır sırasında öndeki araç ilerleyince alarm</title>
-<meta name="description" content="Gümrükte, sınır kapısında, limanda ve fabrika sırasında uyurken sıranızı kaçırmayın. Öndeki tır ya da kamyon ilerleyince telefonunuz sizi yüksek sesle uyandırır. 7 gün ücretsiz.">
+<meta name="description" content="Gümrükte, sınır kapısında, limanda ve fabrika sırasında uyurken sıranızı kaçırmayın. Uygulama öndeki aracın ilerlediğini algıladığında sesli uyarı verir. 7 gün ücretsiz.">
 <link rel="canonical" href="https://tirsiratakip.com/">
 <link rel="alternate" hreflang="tr" href="https://tirsiratakip.com/">
 <link rel="alternate" hreflang="en" href="https://tirsiratakip.com/en/">
+<link rel="alternate" hreflang="ar" href="https://tirsiratakip.com/ar/">
+<link rel="alternate" hreflang="ru" href="https://tirsiratakip.com/ru/">
+<link rel="alternate" hreflang="uk" href="https://tirsiratakip.com/uk/">
+<link rel="alternate" hreflang="de" href="https://tirsiratakip.com/de/">
+<link rel="alternate" hreflang="fr" href="https://tirsiratakip.com/fr/">
+<link rel="alternate" hreflang="es" href="https://tirsiratakip.com/es/">
+<link rel="alternate" hreflang="it" href="https://tirsiratakip.com/it/">
+<link rel="alternate" hreflang="nl" href="https://tirsiratakip.com/nl/">
+<link rel="alternate" hreflang="pt" href="https://tirsiratakip.com/pt/">
+<link rel="alternate" hreflang="be" href="https://tirsiratakip.com/be/">
+<link rel="alternate" hreflang="pl" href="https://tirsiratakip.com/pl/">
+<link rel="alternate" hreflang="cs" href="https://tirsiratakip.com/cs/">
+<link rel="alternate" hreflang="sk" href="https://tirsiratakip.com/sk/">
+<link rel="alternate" hreflang="hu" href="https://tirsiratakip.com/hu/">
+<link rel="alternate" hreflang="ro" href="https://tirsiratakip.com/ro/">
+<link rel="alternate" hreflang="bg" href="https://tirsiratakip.com/bg/">
+<link rel="alternate" hreflang="sr" href="https://tirsiratakip.com/sr/">
+<link rel="alternate" hreflang="lt" href="https://tirsiratakip.com/lt/">
+<link rel="alternate" hreflang="lv" href="https://tirsiratakip.com/lv/">
+<link rel="alternate" hreflang="az" href="https://tirsiratakip.com/az/">
+<link rel="alternate" hreflang="ka" href="https://tirsiratakip.com/ka/">
+<link rel="alternate" hreflang="kk" href="https://tirsiratakip.com/kk/">
+<link rel="alternate" hreflang="uz" href="https://tirsiratakip.com/uz/">
+<link rel="alternate" hreflang="ky" href="https://tirsiratakip.com/ky/">
+<link rel="alternate" hreflang="fa" href="https://tirsiratakip.com/fa/">
+<link rel="alternate" hreflang="sw" href="https://tirsiratakip.com/sw/">
+<link rel="alternate" hreflang="zh" href="https://tirsiratakip.com/zh/">
 <link rel="alternate" hreflang="x-default" href="https://tirsiratakip.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
@@ -34,6 +54,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/locales.css">
 <script type="application/ld+json">
 [{
   "@context": "https://schema.org",
@@ -53,35 +74,24 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
   "description": "Tır sırasında öndeki araç ilerleyince sürücüyü yüksek sesli alarmla uyandıran uygulama. Gümrük, sınır kapısı, liman ve fabrika sıraları için.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "iOS 15+, Android 10+",
-  "inLanguage": ["tr", "en"],
+  "inLanguage": ["tr","en","ar","ru","uk","de","fr","es","it","nl","pt","be","pl","cs","sk","hu","ro","bg","sr","lt","lv","az","ka","kk","uz","ky","fa","sw","zh"],
   "offers": [{"@type": "Offer", "name": "Aylık", "price": "150", "priceCurrency": "TRY", "description": "7 gün ücretsiz deneme, sonra aylık abonelik"}, {"@type": "Offer", "name": "6 aylık", "price": "799", "priceCurrency": "TRY", "description": "7 gün ücretsiz deneme, sonra 6 aylık abonelik"}, {"@type": "Offer", "name": "Yıllık", "price": "1449", "priceCurrency": "TRY", "description": "7 gün ücretsiz deneme, sonra yıllık abonelik"}],
   "author": {"@type": "Person", "name": "Batuhan Yetgin"}
 }, {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "Tır sırasında uyurken sıramı nasıl kaçırmam?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Telefonu ön cama takın, arka kamera öndeki tırı görsün. Tır Sıra Takip öndeki aracı izler ve araç ilerlediği anda en yüksek sesle alarm çalar. Siz dinlenirken sıranız kaybolmaz."}},
-    {"@type": "Question", "name": "İnternet gerekir mi? Yurt dışında çalışır mı?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Takip internetsiz çalışır, görüntüler telefonda işlenir. Sınır kapısında ya da yurt dışında roaming açmanız gerekmez. Abonelik durumunun doğrulanması için haftada bir internete bağlanmak yeterlidir."}},
-    {"@type": "Question", "name": "Hangi telefonlarda çalışır?",
-     "acceptedAnswer": {"@type": "Answer", "text": "iOS 15 ve üstü iPhone ve iPad'lerde, Android 10 ve üstü telefonlarda çalışır. iPhone ve iPad'de takip, uygulama ekranda açıkken çalışır."}},
-    {"@type": "Question", "name": "Alarm neden çalmadı?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Telefonun şarjda, sesinin açık ve sarı kutunun dorsenin üzerinde olduğundan emin olun. Uygulamadaki Alarm öncesi kontrol listesi eksikleri gösterir."}},
-    {"@type": "Question", "name": "Gece ya da sisli havada çalışır mı?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Karanlık, sis ya da kirli cam görüntüyü zayıflatabilir. Kamera dorseyi göremez hâle gelirse alarm çalar ve sizi uyarır."}},
-    {"@type": "Question", "name": "Aboneliğimi nasıl iptal ederim?",
-     "acceptedAnswer": {"@type": "Answer", "text": "iPhone'da Ayarlar, adınız, Abonelikler; Android'de Google Play, Profil, Ödemeler ve abonelikler. İptal dönemin sonunda geçerli olur."}},
-    {"@type": "Question", "name": "Öndeki araç ne kadar ilerleyince alarm çalar?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Öndeki tır yaklaşık 1 metre uzaklaştığında alarm çalar. Telefonu kurarken sarı kutuyu dorsenin üzerine oturtursunuz, uygulama mesafeyi buna göre hesaplar."}},
-    {"@type": "Question", "name": "Yanlış alarm verir mi?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Alarm tek bir kareye bakılarak verilmez; kısa aralıklı birkaç kare birlikte doğrulanır. Yanından geçen biri ya da bir farın ışığı gibi kısa süreli değişimler bu doğrulamada elenir."}},
-    {"@type": "Question", "name": "Telefon ısınırsa ne olur?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Telefon ısındıkça kontrol aralığı uzar ve görüntü çözünürlüğü düşer, böylece ısı artışı yavaşlar. Çok ısınırsa şarjı çıkarmanız ya da telefonu gölgeye almanız için uyarı verir; kritik ısıda sizi uyandıran bir alarm çalar."}},
-    {"@type": "Question", "name": "Hangi şarj aletini kullanmalıyım?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Hızlı şarj gerekmez; normal bir şarj aleti yeterli. Telefonu doğrudan güneş almayan bir yere koyun, pil koruma ayarınız varsa açık bırakabilirsiniz."}},
-    {"@type": "Question", "name": "Alarmı nasıl kapatırım?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Ekrandaki düğmeye 1 saniye basılı tutun. Yarı uykuda yanlışlıkla kapanmaması için tek dokunuş yetmez."}}
+    {"@type":"Question","name":"Tır sırasında uyurken sıramı nasıl kaçırmam?","acceptedAnswer":{"@type":"Answer","text":"Telefonu ön cama takın, arka kamera öndeki tırı görsün. Tır Sıra Takip öndeki aracı belirli aralıklarla kontrol eder ve ilerlediğini algıladığında alarm çalar. Kontrol aralığı ve hareket doğrulaması nedeniyle uyarı gecikebilir."}},
+    {"@type":"Question","name":"İnternet gerekir mi? Yurt dışında çalışır mı?","acceptedAnswer":{"@type":"Answer","text":"Takip internetsiz çalışır, görüntüler telefonda işlenir. Sınır kapısında ya da yurt dışında roaming açmanız gerekmez. Abonelik durumunun doğrulanması için haftada bir internete bağlanmak yeterlidir."}},
+    {"@type":"Question","name":"Hangi telefonlarda çalışır?","acceptedAnswer":{"@type":"Answer","text":"iOS 15 ve üstü iPhone ve iPad'lerde, Android 10 ve üstü telefonlarda çalışır. iPhone ve iPad'de takip, uygulama ekranda açıkken çalışır."}},
+    {"@type":"Question","name":"Alarm neden çalmadı?","acceptedAnswer":{"@type":"Answer","text":"Telefonun şarjda, sesinin açık ve sarı kutunun dorsenin üzerinde olduğundan emin olun. Uygulamadaki \"Alarm öncesi kontrol\" listesi eksikleri gösterir."}},
+    {"@type":"Question","name":"Gece ya da sisli havada çalışır mı?","acceptedAnswer":{"@type":"Answer","text":"Karanlık, sis ya da kirli cam görüntüyü zayıflatabilir. Kamera dorseyi göremez hâle gelirse alarm çalar ve sizi uyarır."}},
+    {"@type":"Question","name":"Aboneliğimi nasıl iptal ederim?","acceptedAnswer":{"@type":"Answer","text":"iPhone'da Ayarlar → adınız → Abonelikler; Android'de Google Play → Profil → Ödemeler ve abonelikler. İptal, dönemin sonunda geçerli olur."}},
+    {"@type":"Question","name":"Öndeki araç ne kadar ilerleyince alarm çalar?","acceptedAnswer":{"@type":"Answer","text":"Uygulama öndeki tırın yaklaşık 1 metre uzaklaştığını algıladığında alarm çalar. Telefonu kurarken sarı kutuyu dorsenin üzerine oturtursunuz, uygulama mesafeyi buna göre hesaplar."}},
+    {"@type":"Question","name":"Yanlış alarm verir mi?","acceptedAnswer":{"@type":"Answer","text":"Alarm tek bir kareye bakılarak verilmez; kısa aralıklı birkaç kare birlikte doğrulanır. Yanından geçen biri ya da bir farın ışığı gibi kısa süreli değişimler bu doğrulamada elenir."}},
+    {"@type":"Question","name":"Telefon ısınırsa ne olur?","acceptedAnswer":{"@type":"Answer","text":"Telefon ısındıkça kontrol aralığı uzar ve görüntü çözünürlüğü düşer, böylece ısı artışı yavaşlar. Çok ısınırsa şarjı çıkarmanız ya da telefonu gölgeye almanız için uyarı verir; kritik ısıda sizi uyandıran bir alarm çalar."}},
+    {"@type":"Question","name":"Hangi şarj aletini kullanmalıyım?","acceptedAnswer":{"@type":"Answer","text":"Hızlı şarj gerekmez; normal bir şarj aleti yeterli. Telefonu doğrudan güneş almayan bir yere koyun, pil koruma ayarınız varsa açık bırakabilirsiniz."}},
+    {"@type":"Question","name":"Alarmı nasıl kapatırım?","acceptedAnswer":{"@type":"Answer","text":"Ekrandaki düğmeye 1 saniye basılı tutun. Yarı uykuda yanlışlıkla kapanmaması için tek dokunuş yetmez."}}
   ]
 }]
 </script>
@@ -94,7 +104,40 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
       <a href="#nasil">Nasıl çalışır</a>
       <a href="#fiyat">Fiyat</a>
       <a href="#destek">Sık sorulanlar</a>
-      <nav class="lang" aria-label="Dil"><a href="/" aria-current="page">TR</a><a href="/en/" hreflang="en" lang="en">EN</a></nav>
+      <details class="language-menu">
+        <summary>Türkçe</summary>
+        <nav>
+          <a lang="tr" dir="auto" hreflang="tr" href="/" aria-current="page">Türkçe</a>
+          <a lang="en" dir="auto" hreflang="en" href="/en/">English</a>
+          <a lang="ar" dir="auto" hreflang="ar" href="/ar/">العربية</a>
+          <a lang="ru" dir="auto" hreflang="ru" href="/ru/">Русский</a>
+          <a lang="uk" dir="auto" hreflang="uk" href="/uk/">Українська</a>
+          <a lang="de" dir="auto" hreflang="de" href="/de/">Deutsch</a>
+          <a lang="fr" dir="auto" hreflang="fr" href="/fr/">Français</a>
+          <a lang="es" dir="auto" hreflang="es" href="/es/">Español</a>
+          <a lang="it" dir="auto" hreflang="it" href="/it/">Italiano</a>
+          <a lang="nl" dir="auto" hreflang="nl" href="/nl/">Nederlands</a>
+          <a lang="pt" dir="auto" hreflang="pt" href="/pt/">Português</a>
+          <a lang="be" dir="auto" hreflang="be" href="/be/">Беларуская</a>
+          <a lang="pl" dir="auto" hreflang="pl" href="/pl/">Polski</a>
+          <a lang="cs" dir="auto" hreflang="cs" href="/cs/">Čeština</a>
+          <a lang="sk" dir="auto" hreflang="sk" href="/sk/">Slovenčina</a>
+          <a lang="hu" dir="auto" hreflang="hu" href="/hu/">Magyar</a>
+          <a lang="ro" dir="auto" hreflang="ro" href="/ro/">Română</a>
+          <a lang="bg" dir="auto" hreflang="bg" href="/bg/">Български</a>
+          <a lang="sr" dir="auto" hreflang="sr" href="/sr/">Српски</a>
+          <a lang="lt" dir="auto" hreflang="lt" href="/lt/">Lietuvių</a>
+          <a lang="lv" dir="auto" hreflang="lv" href="/lv/">Latviešu</a>
+          <a lang="az" dir="auto" hreflang="az" href="/az/">Azərbaycanca</a>
+          <a lang="ka" dir="auto" hreflang="ka" href="/ka/">ქართული</a>
+          <a lang="kk" dir="auto" hreflang="kk" href="/kk/">Қазақша</a>
+          <a lang="uz" dir="auto" hreflang="uz" href="/uz/">Oʻzbekcha</a>
+          <a lang="ky" dir="auto" hreflang="ky" href="/ky/">Кыргызча</a>
+          <a lang="fa" dir="auto" hreflang="fa" href="/fa/">فارسی</a>
+          <a lang="sw" dir="auto" hreflang="sw" href="/sw/">Kiswahili</a>
+          <a lang="zh" dir="auto" hreflang="zh" href="/zh/">中文</a>
+        </nav>
+      </details>
     </div>
   </div>
 </header>
@@ -105,16 +148,17 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
     <div>
       <p class="eyebrow">Tır ve kamyon şoförleri için</p>
       <h1>Tır sırasında uyurken <em>sıranızı kaçırmayın.</em></h1>
-      <p class="lede">Gümrükte, sınır kapısında, limanda ya da fabrika kapısında saatlerce sıra mı bekliyorsunuz? Siz dinlenirken telefon öndeki tırı gözler, araç ilerlediği anda sizi en yüksek sesle uyandırır.</p>
+      <p class="lede">Gümrükte, sınır kapısında, limanda ya da fabrika kapısında saatlerce sıra mı bekliyorsunuz? Siz dinlenirken telefon öndeki tırı belirli aralıklarla kontrol eder. İlerlediğini algıladığında alarm çalar.</p>
       <div class="stores">
         <a class="badge" href="https://apps.apple.com/app/id6820950562"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>İndir</small><b>App Store</b></span></a>
-        <a class="badge" href="https://play.google.com/store/apps/details?id=com.batuhanyetgin.tirTakip&amp;hl=tr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>İndir</small><b>Google Play</b></span></a>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.batuhanyetgin.tirTakip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>İndir</small><b>Google Play</b></span></a>
       </div>
       <ul class="facts">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>İnternetsiz çalışır</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Sessiz modda bile çalar</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Görüntüler telefonda kalır</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>7 gün ücretsiz, kart gerekmez</li>
       </ul>
+      <a class="campaign-link" href="/campaign/?lang=tr">Video kampanyası</a>
     </div>
 
     <div class="demo" id="scene">
@@ -162,19 +206,19 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
         </div>
       </div>
       <ol class="stages" aria-hidden="true"><li>Takipte</li><li>Tır ilerledi</li><li>Alarm</li></ol>
-      <button class="try" id="try">Dene: öndeki tır ilerlesin</button>
+      <button class="try" id="try">Demoyu dene</button>
     </div>
   </div>
 </div>
 
 <div class="stats">
-  <div class="wrap"><dl><div><dt>1 dk</dt><dd>Kurulum süresi</dd></div><div><dt>0 MB</dt><dd>İnternet kullanımı</dd></div><div><dt>%100</dt><dd>Telefonda işlenir</dd></div><div><dt>7 gün</dt><dd>Ücretsiz deneme</dd></div></dl></div>
+  <div class="wrap"><dl><div><dt>1 dk</dt><dd>Kurulum süresi</dd></div><div><dt>0 MB</dt><dd>Takipte veri kullanımı</dd></div><div><dt>%100</dt><dd>Telefonda işlenir</dd></div><div><dt>7 gün</dt><dd>Ücretsiz deneme</dd></div></dl></div>
 </div>
 
 <section id="nasil" class="alt">
   <div class="wrap">
     <h2>Nasıl çalışır</h2>
-    <p class="intro">Kurulum bir dakika sürer. Telefon ön camda öndeki dorseyi izler, siz arkada uyursunuz.</p>
+    <p class="intro">Aracınız park halindeyken telefonu kurun. Yola çıkmadan önce takibi durdurun.</p>
     <ol class="steps">
       <li>
         <div class="phone"><div class="screen"><img src="/img/tr_2.webp" width="860" height="1869" loading="lazy" alt="Ana ekran: Her şey hazır, Hedefi seç düğmesi ve alarm öncesi kontroller"></div></div>
@@ -184,12 +228,12 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
       <li>
         <div class="phone"><div class="screen"><img src="/img/tr_3.webp" width="860" height="1869" loading="lazy" alt="Takip ekranı: öndeki tır takip ediliyor, süre ve son kontrol"></div></div>
         <h3>Alarmı kurun, dinlenin</h3>
-        <p>Ekran kararır, telefon öndeki aracı izlemeye devam eder. Gerisini ona bırakın.</p>
+        <p>Takip başladığında telefonu sabit bırakın. Android’de ekranı kilitleyebilirsiniz. Uygulamayı son uygulamalardan kapatmayın.</p>
       </li>
       <li>
         <div class="phone"><div class="screen"><img src="/img/tr_1.webp" width="860" height="1869" loading="lazy" alt="Alarm ekranı: Öndeki tır ilerledi!"></div></div>
         <h3>Tır ilerleyince uyanın</h3>
-        <p>Öndeki araç kalktığı anda en yüksek sesle alarm çalar. Kapatmak için 1 saniye basılı tutun.</p>
+        <p>Telefon hareketi doğruladığında alarm çalar. Kapatmak için düğmeye 1 saniye basılı tutun.</p>
       </li>
     </ol>
   </div>
@@ -203,7 +247,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
       <li>
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="18" cy="17.5" r="1.8"/></svg></div>
         <h3>Öndeki tır ilerleyince</h3>
-        <p>En yüksek sesle, sessiz modda bile.</p>
+        <p>Hareketi birkaç karede doğruladıktan sonra sesli uyarı verir.</p>
       </li>
       <li>
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c5 0 9 4.5 10 7a13 13 0 0 1-2.4 3.4M6.3 6.3C4.1 7.7 2.6 9.9 2 12c1 2.5 5 7 10 7a9.7 9.7 0 0 0 5.7-1.8M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></div>
@@ -216,7 +260,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
         <p>Güneşte kalan telefon kapanmadan önce sizi uyarır.</p>
       </li>
     </ul>
-    <p class="note">iPhone ve iPad'de takip, uygulama ekranda açıkken çalışır: ekranı kilitlemeyin, uygulamadan çıkmayın.</p>
+    <p class="note">iPhone ve iPad’de uygulamayı ekranda tutun ve ekranı kilitlemeyin. Alarm medya ses düzeyinde çalar. Takipten önce sesi kontrol edin.</p>
   </div>
 </section>
 
@@ -282,7 +326,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
     <div>
       <details>
         <summary>Tır sırasında uyurken sıramı nasıl kaçırmam?</summary>
-        <p>Telefonu ön cama takın, arka kamera öndeki tırı görsün. Tır Sıra Takip öndeki aracı izler ve araç ilerlediği anda en yüksek sesle alarm çalar. Siz dinlenirken sıranız kaybolmaz.</p>
+        <p>Telefonu ön cama takın, arka kamera öndeki tırı görsün. Tır Sıra Takip öndeki aracı belirli aralıklarla kontrol eder ve ilerlediğini algıladığında alarm çalar. Kontrol aralığı ve hareket doğrulaması nedeniyle uyarı gecikebilir.</p>
       </details>
       <details>
         <summary>İnternet gerekir mi? Yurt dışında çalışır mı?</summary>
@@ -306,7 +350,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
       </details>
       <details>
         <summary>Öndeki araç ne kadar ilerleyince alarm çalar?</summary>
-        <p>Öndeki tır yaklaşık 1 metre uzaklaştığında alarm çalar. Telefonu kurarken sarı kutuyu dorsenin üzerine oturtursunuz, uygulama mesafeyi buna göre hesaplar.</p>
+        <p>Uygulama öndeki tırın yaklaşık 1 metre uzaklaştığını algıladığında alarm çalar. Telefonu kurarken sarı kutuyu dorsenin üzerine oturtursunuz, uygulama mesafeyi buna göre hesaplar.</p>
       </details>
       <details>
         <summary>Yanlış alarm verir mi?</summary>
@@ -335,7 +379,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('.lang a');
       <p>Tır Sıra Takip App Store ve Google Play'de yayında. İlk 7 gün ücretsiz.</p>
       <div class="stores">
         <a class="badge" href="https://apps.apple.com/app/id6820950562"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>İndir</small><b>App Store</b></span></a>
-        <a class="badge" href="https://play.google.com/store/apps/details?id=com.batuhanyetgin.tirTakip&amp;hl=tr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>İndir</small><b>Google Play</b></span></a>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.batuhanyetgin.tirTakip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>İndir</small><b>Google Play</b></span></a>
       </div>
     </div>
   </div>
